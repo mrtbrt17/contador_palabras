@@ -1,0 +1,12 @@
+# Este proyecto solo usa librerías estándar de Python
+# No se requieren dependencias externas
+
+# Librerías utilizadas:
+# - os: para operaciones del sistema de archivos
+# - re: para expresiones regulares
+# - collections.Counter: para contar elementos
+
+# Herramientas de testing (opcionales pero recomendadas):
+# - pytest: para ejecutar tests más fácilmente
+# - pytest-cov: para cobertura de código
+# - pytest-mock: para mocking avanzado

@@ -1,0 +1,15 @@
+El contador de palabras es una herramienta muy útil para analizar textos.
+
+Este programa puede contar:
+- El total de palabras en un archivo
+- Las palabras únicas
+- Las palabras más frecuentes
+- Estadísticas adicionales como líneas y caracteres
+
+Es especialmente útil para:
+- Análisis de documentos
+- Estudios de frecuencia de palabras
+- Revisión de textos largos
+- Análisis de contenido
+
+¡Pruébalo con cualquier archivo de texto que tengas!
